@@ -1,0 +1,62 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+    height: 100vh;
+}
+
+.box{
+    border: none;
+    background-color: rgba(165, 42, 42, 0.603);
+    height: auto;
+    width: 25vw;
+    box-shadow: 4px 5px 6px;
+}
+
+.header{
+    text-align: center;
+    padding: 10px;
+    font-size: 1.2em;
+    font-weight: 100;
+    border-bottom: 0.2px solid white;
+    margin-bottom: 10px;
+}
+
+.addtask{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+input{
+    padding: 7px;
+    border-radius: 5px;
+    background-color: rgb(249, 234, 216);
+}
+
+button:hover{
+    border: 1px solid rgb(123, 80, 80);
+    box-shadow: 2px 2px 2px;
+}
+
+button{
+    background-color:rgb(211, 176, 176);
+    color: black;
+    padding: 4px;
+}
+
+ul{
+    list-style: none ;
+    padding: 15px;
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid white;
+    padding: 2px;
+    margin-bottom: 2px;
+
+}
